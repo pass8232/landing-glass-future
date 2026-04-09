@@ -1,0 +1,50 @@
+
+
+main footer p span  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+main footer p span a:nth-child(2) {
+    padding: 9px 20px;
+} 
+
+
+.touch-image {
+    width: 100%;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    border-top: 1px solid rgba(0,0,0,0.2);
+    border-bottom: 1px solid rgba(0,0,0,0.2);
+    padding: 20px 0;
+}
+
+#image-touch {
+    flex: 1;
+    height: auto;
+}
+
+#iframe-touch {
+    flex: 1;
+    border: none;
+    box-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    padding: 20px;
+    margin-right: 10px;
+    max-width: 400px;
+    width: 100%;
+    min-height: 210px;
+}
+
+@media (max-width: 1015px) {
+    #image-touch {
+        flex: 1;
+        height: auto;
+        width: 100%;
+        max-width: 600px;
+    }
+}

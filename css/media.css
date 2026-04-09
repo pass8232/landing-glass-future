@@ -1,0 +1,80 @@
+
+.multimidias {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 700px;
+    height: 500px;
+    background-image: url("../imagens/radio-tv.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: relative;
+}
+
+.multimidias video {
+    width: 50%;
+    min-height: 40%;
+    position: absolute;
+    top: 18%;
+    left: 9%;
+    background-color: black;
+    object-fit: cover;
+}
+
+.multimidias audio {
+    width: 30%;
+    height: 30px;
+    position: absolute;
+    bottom: 16.5%;
+    right: 5%;
+    border-radius: 0;
+    border: none;
+
+
+    background-color: #fff; 
+    border-radius: 30px;
+    filter: invert(1) brightness(1.5); 
+    outline: none;
+}
+
+main footer p span  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+main footer p span a:nth-child(2) {
+    padding: 9px 20px;
+} 
+
+@media (max-width: 750px) {
+    .multimidias {
+        /* margin: 0 auto; */
+        width: 80%;
+        background-image: url("../imagens/radio-tv.png");
+        background-repeat: no-repeat;
+        background-size: contain;
+        position: relative;
+    }
+
+    .multimidias video {
+        width: 52%;
+        min-height: 30%;
+        position: absolute;
+        top: 4%;
+        left: 7%;
+        background-color: black;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+    }
+
+    .multimidias audio {
+        width: 32%;
+        height: 15px;
+        position: absolute;
+        top: 36%;
+        right: 4%;
+        border-radius: 0;
+        border: none;
+    }
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/form.css">
+    <title>Especificações</title>
+</head>
+<body>
+        
+         <header>
+            <hgroup>
+                <h1>Google Glass</h1>
+                <h2>A revolução do Google está chegando</h2>
+            </hgroup>
+
+            <img src="imagens/glass-oculos-preto-peq.png" id="icone-oculos">
+
+            <nav>
+                <h1>Menu Principal</h1>
+                
+                <ul>
+                     <li><a class="pop-link" href="index.html">Home</a></li>
+                     <li><a class="pop-link" href="specs.html">Especificações</a></li>
+                     <li><a class="pop-link" href="fotos.html">Fotos</a></li>
+                     <li><a class="pop-link" href="multimidia.html">Multimídia</a></li>
+                     <li><a class="pop-link" href="fale-conosco.html">Fale conosco</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="main-spect">
+
+            <section>
+                <hgroup>
+                    <h3>Fale Comigo > Contato</h3>
+                    <h1>Formulário de Contato</h1>
+                    <h2>por Estudante Lucas Moura</h2>
+                    <h3 class="realce-title">Atualizado em 05/11/2026</h3>
+                </hgroup>
+
+                <div style="margin-top: 50px;">
+
+                </div>
+
+                <form action="mailto:lucans021@gmail.com" id="formulario-envio" oninput="mostrarPreco();">
+                    <fieldset id="usuario">
+                        <legend>Identificação do Usuário</legend>
+                        <p><label for="nome">Nome:</label>
+                            <input type="text" name="nome" id="nome" placeholder="Seu Nome">
+                        </p>
+                        <p><label for="senha">Senha:</label>
+                            <input type="password" name="senha" id="senha" placeholder="Senha">
+                        </p>
+                        <p><label for="email">E-mail:</label>
+                            <input type="email" name="email" id="email" placeholder="Email">
+                        </p>
+
+                        <fieldset class="campo-radios">
+                            <legend>Sexo</legend>
+                            <p><input type="radio" name="sexo" id="homem"> <label for="homem">Masculino</label></p>
+                            <p><input type="radio" name="sexo" id="mulher" checked> <label for="mulher">Feminino</label></p>
+                        </fieldset>
+                        <p><label for="data">Data de Nascimento:</label>
+                            <input type="date" name="data" id="data">
+                        </p>
+                    </fieldset>
+
+                    <fieldset id="endereco">
+                        <legend>Endereço do Usuário</legend>
+                        <p><label for="rua">Logradouro:</label>
+                            <input type="text" name="rua" id="rua" placeholder="Rua N°, Av, Trav..."> 
+                        </p>
+                        <p><label for="numero">Número:</label>
+                            <input type="number" name="numero" id="numero" placeholder="Número da Rua">
+                        </p>
+                        <select name="estado" id="estado">
+                            <optgroup label="Região Sudeste" value="Região Sudeste">
+                                <option value="RJ">Rio de Janeiro</option>
+                                <option value="MG">Minas Gerais</option>
+                                <option value="SP">São Paulo</option>
+                                <option value="ES" selected>Espírito Santo</option>
+                            </optgroup>
+
+                            <optgroup label="Região Sul" value="Região Sul">
+                                <option value="PR">Paraná</option>
+                                <option value="SC">Santa Catarina</option>
+                                <option value="RS">Rio Grande do Sul</option>
+                            </optgroup>
+                        </select>
+                        <p><label for="cidades">Cidade:</label>
+                          <input type="text" name="cidades" id="cidades" placeholder="Sua Cidade" list="lista-cidades">
+                        </p>
+
+                        <datalist id="lista-cidades">
+                            <option value="Rio de Janeiro"></option>
+                            <option value="São José do rio Petro"></option>
+                            <option value="Sorocaba"></option>
+                            <option value="Campinas"></option>
+                            <option value="Araraquara"></option>
+                            <option value="Mauá"></option>
+                            <option value="Santos"></option>
+                            <option value="Guarulhos"></option>
+                            <option value="São Roque"></option>
+                            <option value="Boituva"></option>
+                        </datalist>
+                    </fieldset>
+
+                    <fieldset id="mensagem">
+                        <legend>Mensagem do Usuário</legend>
+                        <p style="display: flex;"> <label for="urgencia"> Grau de Urgência: </label>
+                            <span style="margin-left: -2.5rem;">Min</span> <input type="range" name="urgencia" id="urgencia" step="2" size="10" min="0" max="10"> <span style="margin-left: -2.5rem;">Máx</span>
+                        </p>
+                        <p style="display: flex;flex-flow: column;"><label for="mensagem">Mensagem</label> 
+                            <textarea style="margin-left: 30px; margin-bottom: 30px;" name="mensagem" id="mensagem"></textarea>
+                        </p>
+                    </fieldset>
+
+                    <fieldset id="precos">
+                        <legend>Quero um Google Glass</legend>
+                        <p> <input type="checkbox" name="pedir" id="pedir">
+                            <label for="pedir">Gostaria de adquirir um Google Glass quando disponível</label>
+                        </p>
+                        <p><label for="cor">Cor:</label>
+                            <input type="color" name="cor" id="cor" value="#192773">
+                        </p>
+                        <p><label for="quantidade">Quantidade:</label>
+                         <input type="number" name="quantidade" id="quantidade" min="0" max="5" value="0">
+                        </p>
+                        <p><label for="preco">Preço Total: R$</label>
+                            <input type="text" name="preco" id="preco" placeholder="R$ Total" readonly>
+                        </p>
+                    </fieldset>
+
+
+                    <input type="image" src="imagens/botao-enviar.png">
+                </form>
+
+            </section>
+
+            <footer>
+                <p>
+                    &copy; 2026 - por estudante Lucas Moura 
+                    <span>
+                        <a class="contato-tel" href="https://wa.me/5521994094904" target="_blank"><i class="bi bi-whatsapp"></i> WhatsApp</a>  
+                        <a href="#" class="link-footer"><i class="bi bi-github" style="margin-right: 7px;"></i> GitHub</a> 
+                    </span>
+                </p>
+            </footer>
+        </main>
+
+
+        <script src="javascript/funcoes.js"></script>
+</body>
+</html>
